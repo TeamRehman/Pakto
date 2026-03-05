@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pakto Campaign</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>GUNZ Red Packet Code</h1>
+    <p>Use the code in Binance Pay before limits end</p>
+  </header>
+
+  <section class="timer">
+    ⏳ <strong>26 days left</strong> • Updated every 24 hours
+  </section>
+
+  <section class="cards">
+
+    <!-- STAGE 1 -->
+    <div id="card1" class="card active">
+      <h2>Stage 1</h2>
+      <p>Users: 20</p>
+      <p>Reward: <strong>0.004+ USDT per user</strong></p>
+
+      <div class="code-box">
+        <span id="code1">BP2IDOBD3A</span>
+        <button onclick="copyCode('code1')">Copy</button>
+      </div>
+
+      <div class="progress"><div id="bar1" class="bar" style="width: 60%"></div></div>
+      <p class="count" id="count1">12 / 20 claimed</p>
+      <button onclick="claim(1)">Claim (Simulate +1 user)</button>
+    </div>
+
+    <!-- STAGE 2 -->
+    <div id="card2" class="card locked">
+      <h2>Stage 2 🔒</h2>
+      <p>Users: 100</p>
+      <p>Reward: <strong>0.004+ USDT per user</strong></p>
+
+      <div class="code-box hidden">
+        <span id="code2">BP2IDOBD3A</span>
+        <button onclick="copyCode('code2')">Copy</button>
+      </div>
+
+      <div class="progress"><div id="bar2" class="bar" style="width: 0%"></div></div>
+      <p class="count" id="count2">0 / 100 claimed</p>
+      <button onclick="claim(2)" disabled>Locked</button>
+    </div>
+
+    <!-- STAGE 3 -->
+    <div id="card3" class="card locked">
+      <h2>Stage 3 🔒</h2>
+      <p>Users: 300</p>
+      <p>Reward: <strong>0.004+ USDT per user</strong></p>
+
+      <div class="code-box hidden">
+        <span id="code3">BP2IDOBD3A</span>
+        <button onclick="copyCode('code3')">Copy</button>
+      </div>
+
+      <div class="progress"><div id="bar3" class="bar" style="width: 0%"></div></div>
+      <p class="count" id="count3">0 / 300 claimed</p>
+      <button onclick="claim(3)" disabled>Locked</button>
+    </div>
+
+    <!-- STAGE 4 -->
+    <div id="card4" class="card locked">
+      <h2>Stage 4 🔒</h2>
+      <p>Users: 700</p>
+      <p>Reward: <strong>0.004+ USDT per user</strong></p>
+
+      <div class="code-box hidden">
+        <span id="code4">BP2IDOBD3A</span>
+        <button onclick="copyCode('code4')">Copy</button>
+      </div>
+
+      <div class="progress"><div id="bar4" class="bar" style="width: 0%"></div></div>
+      <p class="count" id="count4">0 / 700 claimed</p>
+      <button onclick="claim(4)" disabled>Locked</button>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>Total users: <strong id="total">12 / 1120</strong></p>
+    <p>Pakto is not affiliated with any exchange.</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
